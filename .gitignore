@@ -1,0 +1,70 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+
+# === Virtual environments ===
+.venv/
+venv/
+env/
+ENV/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb
+
+# === PyTorch / ML ===
+# Веса модели — большие файлы, не пушим в git
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Кеш torch hub
+.torch/
+
+# === Dataset ===
+# Картинки паспортов — персональные данные, в git не место
+data/
+
+# Но оставим саму структуру папок через .gitkeep
+!data/.gitkeep
+!data/train/.gitkeep
+!data/val/.gitkeep
+!data/train/0_not_passport/.gitkeep
+!data/train/1_front/.gitkeep
+!data/train/2_back/.gitkeep
+!data/val/0_not_passport/.gitkeep
+!data/val/1_front/.gitkeep
+!data/val/2_back/.gitkeep
+
+# Тестовые картинки
+test.jpg
+test.png
+test*.jpg
+test*.png
+
+# === Logs ===
+*.log
+logs/
+runs/
+wandb/
+mlruns/
+
+# === OS ===
+.DS_Store
+desktop.ini
